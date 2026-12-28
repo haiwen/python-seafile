@@ -14,7 +14,7 @@ class ClientHttpError(Exception):
 
 
 class DoesNotExist(Exception):
-    """Raised when not matching resource can be found."""
+    """Raised when no matching resource can be found."""
     def __init__(self, msg):
         super(DoesNotExist, self).__init__()
         self.msg = msg
